@@ -1,5 +1,5 @@
 ### 어서오세요.
-🔹 **Game Client Programmer**  
+🔹 **Unity Game Programmer**  
 
 🔹 관심 분야  
   - **Unity Engine 기반 게임 개발** (C#)
